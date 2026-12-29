@@ -1,0 +1,7 @@
+﻿Endpoint,Component,Difference,Nominal 95% CI,Three-contrast CI,Twelve-contrast CI
+CR,Pathway preservation,+4.81,"[2.48, 7.42]","[2.01, 7.95]","[1.61, 8.66]"
+CR,PCRA vs. hard prototype,+1.87,"[0.31, 3.68]","[0.08, 4.07]","[-0.19, 4.61]"
+CR,Within-drug ranking,-0.01,"[-0.73, 0.64]","[-0.91, 0.77]","[-1.09, 0.91]"
+CR+PR,Pathway preservation,+4.82,"[2.75, 6.96]","[2.33, 7.49]","[1.90, 7.92]"
+CR+PR,PCRA vs. hard prototype,+2.15,"[0.47, 3.98]","[0.18, 4.42]","[-0.06, 4.98]"
+CR+PR,Within-drug ranking,+0.29,"[-0.43, 1.01]","[-0.58, 1.18]","[-0.75, 1.36]"

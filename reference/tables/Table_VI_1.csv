@@ -1,0 +1,11 @@
+﻿Drug,CR tests,q < 0.05,AUC > 0.5,AUC < 0.5,CR+PR tests,q < 0.05,AUC > 0.5,AUC < 0.5
+5-Fluorouracil,49,0,0,0,49,5,5,0
+Cisplatin,49,15,14,1,49,11,11,0
+Cyclophosphamide,49,0,0,0,49,0,0,0
+Docetaxel,49,0,0,0,49,1,1,0
+Doxorubicin,49,0,0,0,49,0,0,0
+Etoposide,49,4,4,0,49,0,0,0
+Gemcitabine,49,4,1,3,49,0,0,0
+Paclitaxel,49,0,0,0,49,0,0,0
+Temozolomide,49,29,21,8,49,28,20,8
+Total,441,52,40,12,441,45,37,8

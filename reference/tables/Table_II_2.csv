@@ -1,0 +1,7 @@
+﻿Endpoint,Measure,Difference,Nominal 95% CI,Six-contrast adjusted CI
+CR,AUROC,+6.02,"[2.59, 9.68]","[1.45, 10.79]"
+CR,AUPR,+4.29,"[1.93, 6.74]","[1.24, 7.53]"
+CR,Within-cancer AUROC,+3.45,"[0.96, 5.98]","[0.02, 6.89]"
+CR+PR,AUROC,+7.04,"[3.88, 10.45]","[3.00, 11.61]"
+CR+PR,AUPR,+4.18,"[2.24, 6.19]","[1.64, 6.89]"
+CR+PR,Within-cancer AUROC,+3.71,"[1.28, 6.07]","[0.40, 7.05]"

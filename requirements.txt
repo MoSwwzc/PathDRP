@@ -1,0 +1,8 @@
+# Python 3.12. Install torch from the CUDA 12.8 wheel index for the tested GPU build.
+torch==2.8.0
+torch-geometric==2.7.0
+numpy==2.4.3
+pandas==3.0.2
+scikit-learn==1.8.0
+rdkit==2025.9.6
+scipy==1.17.1

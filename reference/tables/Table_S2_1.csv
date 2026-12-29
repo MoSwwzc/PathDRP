@@ -1,0 +1,10 @@
+﻿Step,Scope,Procedure
+Gene panel,"1,306 genes","Inherited expression panel, with at least three matched genes per retained Hallmark set."
+Pretraining,100 epochs,Shared-private autoencoders on CCLE and non-evaluation TCGA expression.
+GDSC data,715 lines,Mean within each release and cell-drug key. GDSC2 takes priority on overlap.
+Source scaling,Five folds,572 training lines per fold determine the gene means and standard deviations.
+Response target,Observed entries,GDSC Z_SCORE below zero denotes sensitivity. Missing assay labels are masked.
+Drug graph,64-bit RDK,"Fold-specific co-sensitivity counts, column normalization, threshold 0.1, complement and self-loops."
+Supervised fit,400 epochs,"Source BCE, continuous within-drug ranking and pathway reconstruction."
+Joint adaptation,300 epochs,Adversarial alignment and PCRA with the supervised and reconstruction objectives.
+Evaluation,"1,186 patients",Average expression by patient after applying fixed non-evaluation scaling.

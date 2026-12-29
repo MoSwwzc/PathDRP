@@ -1,0 +1,7 @@
+﻿Endpoint,Quantity,Difference (pp),Nominal 95% CI,Draws
+CR,Total AUROC gain,+6.02,"[2.59, 9.68]",5000
+CR,Contribution from same-cancer pairs,+1.50,"[0.26, 2.80]",5000
+CR,Contribution from cross-cancer pairs,+4.53,"[2.12, 7.21]",5000
+CR+PR,Total AUROC gain,+7.04,"[3.88, 10.45]",5000
+CR+PR,Contribution from same-cancer pairs,+1.43,"[0.34, 2.59]",5000
+CR+PR,Contribution from cross-cancer pairs,+5.61,"[3.16, 8.36]",5000

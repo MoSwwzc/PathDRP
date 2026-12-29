@@ -1,0 +1,6 @@
+﻿Method,Matched AUC,Other-drug AUC,Δ (pp),Nominal 95% CI,Drugs higher
+"PathDRP, frozen",0.5859,0.5504,+3.55,"[1.30, 5.63]",32
+"Backbone, frozen",0.5765,0.5427,+3.37,"[1.18, 5.37]",33
+"PathDRP, UDA",0.5746,0.5434,+3.12,"[1.07, 5.04]",30
+"Backbone, UDA",0.5552,0.5286,+2.66,"[0.72, 4.41]",30
+LogReg-1306,0.6019,0.5563,+4.56,"[1.46, 7.14]",35

@@ -1,0 +1,13 @@
+﻿Endpoint,Measure,Component,Difference,Nominal 95% CI,Three-contrast CI
+CR,Overall,Pathway preservation,+4.28,"[2.06, 6.41]","[1.57, 6.86]"
+CR,Overall,PCRA,+1.08,"[-0.31, 2.48]","[-0.66, 2.85]"
+CR,Overall,Within-drug ranking,+0.13,"[-0.50, 0.72]","[-0.63, 0.86]"
+CR,Within,Pathway preservation,+2.61,"[0.71, 4.58]","[0.26, 4.89]"
+CR,Within,PCRA,+0.86,"[-0.32, 2.08]","[-0.61, 2.33]"
+CR,Within,Within-drug ranking,+0.65,"[0.05, 1.34]","[-0.08, 1.51]"
+CR+PR,Overall,Pathway preservation,+4.59,"[2.65, 6.30]","[2.21, 6.70]"
+CR+PR,Overall,PCRA,+1.49,"[0.14, 2.87]","[-0.15, 3.18]"
+CR+PR,Overall,Within-drug ranking,+0.30,"[-0.40, 1.00]","[-0.57, 1.16]"
+CR+PR,Within,Pathway preservation,+2.78,"[0.87, 4.61]","[0.40, 5.07]"
+CR+PR,Within,PCRA,+1.33,"[-0.00, 2.65]","[-0.32, 2.95]"
+CR+PR,Within,Within-drug ranking,+0.73,"[0.01, 1.51]","[-0.13, 1.68]"

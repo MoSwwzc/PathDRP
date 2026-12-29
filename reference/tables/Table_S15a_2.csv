@@ -1,0 +1,6 @@
+﻿Contrast,Δ (pp),Nominal 95% CI,Valid draws
+Frozen PathDRP minus frozen backbone,+0.94,"[0.08, 1.74]",4982
+UDA PathDRP minus UDA backbone,+1.94,"[0.52, 3.42]",4982
+Frozen PathDRP minus UDA PathDRP,+1.14,"[-0.24, 2.46]",4982
+Frozen PathDRP minus LogReg-1306,-1.59,"[-2.98, -0.05]",4982
+UDA PathDRP minus LogReg-1306,-2.73,"[-4.85, -0.30]",4982

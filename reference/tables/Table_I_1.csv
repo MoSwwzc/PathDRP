@@ -1,0 +1,6 @@
+﻿Dataset,Unit,Count,Role in the revised experiments
+CCLE,Cell lines,"1,517","1,143 used for shared-private training and 374 for validation."
+GDSC,Labeled lines,715,"6,081 measured drug responses. Each fold has 572 training and 143 validation lines."
+TCGA adaptation,Expression profiles,"8,611",Non-evaluation pool for standardization and unsupervised learning.
+TCGA evaluation,Patients,"1,186","1,197 profiles aggregated by patient. Evaluation patients were excluded from fitting."
+PDTC,Expression profiles,39,"20 models have observations for the 50 drugs, with 926 responses in total."

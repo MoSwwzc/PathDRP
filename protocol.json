@@ -1,0 +1,38 @@
+{
+  "p1_prespecified_executable_rule": {
+    "gates": {
+      "ad_eff_rank_min": 4.0,
+      "ad_pw_ridge_R2_min": 0.7,
+      "ad_same_cos_min": 0.63,
+      "ad_pair_r_min": 0.6
+    },
+    "objective": "maximize (gdsc_ov + gdsc_wt) subject to assert len(eligible) >= 1"
+  },
+  "runs": [
+    4101,
+    4102,
+    4103,
+    4104,
+    4105
+  ],
+  "folds": 5,
+  "fold_seed": 2024,
+  "epochs": [
+    100,
+    400,
+    300
+  ],
+  "lr": 0.0001,
+  "method": "PathDRP",
+  "defaults": {
+    "lam_pw": 2.0,
+    "lam_rank": 0.5,
+    "rank_mode": "cont",
+    "use_sphere": true,
+    "use_pcra": true,
+    "use_eb_graph": true,
+    "kappa": 10.0,
+    "tau": 0.15,
+    "ema": 0.99
+  }
+}

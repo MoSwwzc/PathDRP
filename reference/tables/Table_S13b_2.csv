@@ -1,0 +1,5 @@
+﻿Target tissue,Head and neck,Pancreas,Breast,Colon
+Head and Neck,0.91918,0.01678,0.02010,0.00000
+Pancreas,0.01871,0.90230,0.02258,0.00000
+Breast,0.01972,0.01987,0.92165,0.00000
+Colon,0.01437,0.00000,0.00000,0.94259

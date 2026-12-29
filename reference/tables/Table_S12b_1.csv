@@ -1,0 +1,5 @@
+﻿Endpoint,Measure,PathDRP,Lookup,Δ (pp),Nominal 95% CI,Draws
+CR,Overall,0.6718,0.6046,+6.73,"[1.88, 12.68]",5000
+CR,Within cancer,0.6526,0.5000,+15.26,"[10.50, 19.85]",5000
+CR+PR,Overall,0.6662,0.6328,+3.34,"[-1.04, 9.70]",5000
+CR+PR,Within cancer,0.6278,0.5000,+12.78,"[7.55, 17.79]",4997

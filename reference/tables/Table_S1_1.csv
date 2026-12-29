@@ -1,0 +1,11 @@
+﻿Method,Runs,Training or evaluation protocol,Preprocessing and comparison scope
+CODE-AE,25,Shared and private expression features,Archived transfer run
+DeepSADR,5,Drug and expression features,Archived target scaling includes evaluation expression
+MACB-DRP,5,"Isolated evaluation, five source folds",Corrected probability threshold for ACC and F1
+TransDRP,25,Hard-prototype adaptation,"Non-evaluation TCGA scaling, 8,611 profiles"
+WISER,25,Representation transfer,Archived transfer run
+scDEAL,25,Expression transfer,Archived transfer run
+DruID-UDA,25,Unlabeled domain adaptation,Archived transfer run
+GANDALF-UDA,25,Unlabeled domain adaptation,Archived transfer run
+LogReg-1306,5,Per-drug logistic regression,"Training-fold scaling, source-selected penalty"
+PathDRP,25,"PCRA, pathway preservation and ranking","Non-evaluation TCGA scaling, 8,611 profiles"

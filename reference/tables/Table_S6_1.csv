@@ -1,0 +1,10 @@
+﻿Drug,Tissue groups,Mean line count,Mean graph fraction
+5-Fluorouracil,"Colon, Stomach, Esophagus/Stomach",51.0,0.411
+Cisplatin,"Lung, Ovarian, Testis, Bladder",78.5,0.254
+Cyclophosphamide,"Lymphoid, Breast",116.5,0.093
+Docetaxel,"Breast, Prostate, Lung",94.3,0.210
+Doxorubicin,"Breast, Lymphoid, Sarcoma",77.7,0.396
+Etoposide,"Lung, Testis, Lymphoid",125.3,0.243
+Gemcitabine,"Pancreas, Lung",129.0,0.101
+Paclitaxel,"Breast, Lung, Ovarian",112.7,0.102
+Temozolomide,"Brain, Nervous System",68.5,0.147

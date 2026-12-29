@@ -1,0 +1,7 @@
+﻿Endpoint,Alternative,Difference,Nominal 95% CI
+CR,Concatenation,+0.42,"[-1.59, 2.42]"
+CR,"Late, β = 0.05",+4.14,"[1.24, 6.91]"
+CR,"Late, β = 2.00",+16.63,"[12.46, 20.89]"
+CR+PR,Concatenation,-0.24,"[-2.69, 2.36]"
+CR+PR,"Late, β = 0.05",+4.38,"[1.74, 6.82]"
+CR+PR,"Late, β = 2.00",+13.14,"[8.82, 17.69]"

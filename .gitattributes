@@ -1,0 +1,4 @@
+* -text
+*.pt binary
+*.npy binary
+*.csv whitespace=cr-at-eol

@@ -1,0 +1,7 @@
+﻿Endpoint,Stratum or interaction,Common drugs,Δ (pp),Nominal 95% CI
+CR,Single drug,6,-0.00,"[-7.32, 7.78]"
+CR,Multiple drugs,6,-7.52,"[-11.04, -3.94]"
+CR,Single minus multiple,6,+7.51,"[-0.70, 16.27]"
+CR+PR,Single drug,6,+5.42,"[-2.46, 13.77]"
+CR+PR,Multiple drugs,6,-6.88,"[-10.45, -3.41]"
+CR+PR,Single minus multiple,6,+12.29,"[3.53, 21.75]"

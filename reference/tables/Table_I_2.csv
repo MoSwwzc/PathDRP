@@ -1,0 +1,11 @@
+﻿Drug,Fig. 2,Records,CR,Non-CR,CR rate,CR+PR,SD+PD,CR+PR rate
+5-Fluorouracil,5-FU,220,130,90,59.1%,137,83,62.3%
+Cisplatin,CDDP,417,253,164,60.7%,302,115,72.4%
+Cyclophosphamide,CTX,170,149,21,87.6%,155,15,91.2%
+Docetaxel,DTX,159,103,56,64.8%,108,51,67.9%
+Doxorubicin,DOX,159,99,60,62.3%,119,40,74.8%
+Etoposide,ETO,96,62,34,64.6%,80,16,83.3%
+Gemcitabine,GEM,230,90,140,39.1%,113,117,49.1%
+Paclitaxel,PTX,222,135,87,60.8%,153,69,68.9%
+Temozolomide,TMZ,134,29,105,21.6%,34,100,25.4%
+Total,All,1807,1050,757,58.1%,1201,606,66.5%

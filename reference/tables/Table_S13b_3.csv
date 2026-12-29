@@ -1,0 +1,5 @@
+﻿Source reference,Relation,Pairs,Increase,Control,PathDRP,Mean change,Spearman ρ,Permutation p
+Fixed,Linked,86,80,0.0240,0.0778,0.0538,0.379,0.00001
+Fixed,Unlinked,496,233,-0.0155,-0.0155,0.0000,—,—
+Re-encoded,Linked,86,63,0.4973,0.5192,0.0219,0.043,0.30577
+Re-encoded,Unlinked,496,338,0.3849,0.4005,0.0156,—,—

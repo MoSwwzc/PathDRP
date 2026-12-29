@@ -1,0 +1,6 @@
+﻿Configuration,Spearman r,Run SD,Kendall τ,AUROC,Within tissue,Extreme 20% AUC
+PathDRP,0.4454,0.0378,0.3078,0.7140,0.6443,0.8399
+Without ranking,0.4298,0.0331,0.2963,0.7073,0.6389,0.8286
+Binary pairs,0.4338,0.0355,0.2990,0.7093,0.6390,0.8323
+Ranking only,0.4333,0.0335,0.2996,0.7057,0.6324,0.8319
+Hard-EMA,0.4192,0.0313,0.2889,0.6998,0.6270,0.8225

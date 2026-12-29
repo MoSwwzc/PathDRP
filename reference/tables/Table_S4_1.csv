@@ -1,0 +1,11 @@
+﻿Drug,Hallmark gene set,Within AUROC,Permutation p,BH q
+Cisplatin,Mtorc1 signaling,0.6441,0.00001,0.00044
+Cisplatin,Pi3k akt mtor signaling,0.6472,0.00001,0.00044
+Cisplatin,Unfolded protein response,0.6464,0.00001,0.00044
+Temozolomide,Androgen response,0.2121,0.00001,0.00044
+Temozolomide,Apical surface,0.8025,0.00001,0.00044
+Temozolomide,Epithelial mesenchymal transition,0.7691,0.00001,0.00044
+Temozolomide,Estrogen response early,0.1514,0.00001,0.00044
+Temozolomide,Estrogen response late,0.1768,0.00001,0.00044
+Temozolomide,Kras signaling dn,0.1870,0.00001,0.00044
+Temozolomide,Protein secretion,0.1921,0.00001,0.00044

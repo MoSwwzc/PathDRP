@@ -1,0 +1,7 @@
+﻿Cancer type,CCLE,TCGA,Input cosine,PathDRP cosine,Input mix,PathDRP mix
+Lung,154,157,0.3152,0.8291,7.0%,9.9%
+Uterine,46,149,0.4701,0.8736,11.6%,12.3%
+Head and Neck,49,76,0.6919,0.7376,8.4%,6.6%
+Colon,60,42,0.7603,0.8911,5.0%,10.9%
+Pancreas,40,74,0.5948,0.8407,8.8%,12.6%
+Brain,73,129,0.2824,-0.0052,4.0%,1.0%

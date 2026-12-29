@@ -60,7 +60,9 @@ def _cosine_nonnegative(x: np.ndarray) -> np.ndarray:
     return sim.astype(np.float32)
 
 
-def _postprocess_graph(sim: np.ndarray, top_k: int = 5, threshold: float = 0.0) -> np.ndarray:
+def _postprocess_graph(
+    sim: np.ndarray, top_k: int = 5, threshold: float = 0.0
+) -> np.ndarray:
     sim = np.nan_to_num(sim.astype(np.float32), nan=0.0, posinf=0.0, neginf=0.0)
     n = sim.shape[0]
     out = np.zeros_like(sim, dtype=np.float32)
@@ -69,7 +71,7 @@ def _postprocess_graph(sim: np.ndarray, top_k: int = 5, threshold: float = 0.0) 
         row[row < threshold] = 0.0
         row[i] = max(row[i], 1.0)
         if top_k > 0 and top_k < n:
-            keep = np.argsort(row)[-(top_k + 1):]
+            keep = np.argsort(row)[-(top_k + 1) :]
             sparse = np.zeros_like(row)
             sparse[keep] = row[keep]
             row = sparse
@@ -124,9 +126,13 @@ def build_pathway_similarity(
 ) -> np.ndarray:
     domain = str(domain).lower()
     if domain == "target":
-        use_df = gex_features_df.loc[gex_features_df.index.astype(str).str.startswith("TCGA")]
+        use_df = gex_features_df.loc[
+            gex_features_df.index.astype(str).str.startswith("TCGA")
+        ]
     elif domain == "source":
-        use_df = gex_features_df.loc[~gex_features_df.index.astype(str).str.startswith("TCGA")]
+        use_df = gex_features_df.loc[
+            ~gex_features_df.index.astype(str).str.startswith("TCGA")
+        ]
     elif domain == "all":
         use_df = gex_features_df
     else:
@@ -134,7 +140,9 @@ def build_pathway_similarity(
 
     gene_sets = load_gmt(gmt_path, min_overlap=min_overlap)
     pathway_scores = pathway_activity_matrix(use_df, gene_sets, min_overlap=min_overlap)
-    tissue_names = [name for name, _ in sorted(tissue_map.items(), key=lambda item: item[1])]
+    tissue_names = [
+        name for name, _ in sorted(tissue_map.items(), key=lambda item: item[1])
+    ]
     centroids = []
     all_scores = pathway_scores.mean(axis=0).values.astype(np.float32)
     for tissue in tissue_names:
@@ -142,12 +150,16 @@ def build_pathway_similarity(
         if mask.sum() == 0:
             centroids.append(all_scores)
         else:
-            centroids.append(pathway_scores.loc[mask].mean(axis=0).values.astype(np.float32))
+            centroids.append(
+                pathway_scores.loc[mask].mean(axis=0).values.astype(np.float32)
+            )
     return _cosine_nonnegative(np.vstack(centroids))
 
 
 def build_semantic_similarity(tissue_map: dict[str, int]) -> np.ndarray:
-    tissue_names = [name for name, _ in sorted(tissue_map.items(), key=lambda item: item[1])]
+    tissue_names = [
+        name for name, _ in sorted(tissue_map.items(), key=lambda item: item[1])
+    ]
     descriptions = []
     for tissue in tissue_names:
         key = _normalize_name(tissue)
@@ -203,6 +215,8 @@ def build_phenotype_graph(
         raise ValueError(f"Unknown phenotype graph source: {graph_source}")
 
     graph = _postprocess_graph(sim, top_k=top_k, threshold=threshold)
-    tissue_names = [name for name, _ in sorted(tissue_map.items(), key=lambda item: item[1])]
+    tissue_names = [
+        name for name, _ in sorted(tissue_map.items(), key=lambda item: item[1])
+    ]
     graph_df = pd.DataFrame(graph, index=tissue_names, columns=tissue_names)
     return graph.astype(np.float32), graph_df

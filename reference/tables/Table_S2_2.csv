@@ -1,0 +1,2 @@
+﻿Representation,Pathways,PW weight,Rank weight,Margin,κ,Temperature,EMA,Learning rate
+64,49,2.0,0.5,0.25,10,0.15,0.99,0.0001

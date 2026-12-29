@@ -1,0 +1,11 @@
+{
+  "h.all.v2026.1.Hs.symbols.gmt": "eecaf6dad908334ae885406ec72bdc0646d8917588ed7c219fac92fc5363f596",
+  "preprocessed/1000gene_features.csv": "8b7314d3356f321304f03ffb884efd1f31d085daf1ca7cb24a6ad96f749998a5",
+  "raw_dat/CCLE/sample_info.csv": "77ea6d62b823542c9f54ee2fef82a9a868efd7e942fa13b41e45497507b94e2a",
+  "raw_dat/GDSC/GDSC1_fitted_dose_response_25Feb20.csv": "0e5d4fbd49b8bef41e128ad28c8468e26390ebc48c8941406bafd54d0ee332b1",
+  "raw_dat/GDSC/GDSC2_fitted_dose_response_25Feb20.csv": "0883b3ef6e440603094c43c74044e1d333fce61e92e3efa374ea3a54f0b50302",
+  "raw_dat/GDSC/drug_smiles.csv": "60988c3691e80a9d5fea926906786656ee1708ed1a75c85a194d74699ab7e0ae",
+  "raw_dat/GDSC/gdsc_cell_line_annotation.csv": "1f84f06956a493815228a143082ec88e82dab835caa4976ea10a9d60618f8640",
+  "raw_dat/TCGA/TCGA_phenotype_denseDataOnlyDownload.tsv.gz": "183a979cfec3ac06026c9eac9af5305a366860550570adb1f61524f620d0f9d6",
+  "TCGA_labels.csv": "5ec596ad29acff34f461b7df2ca0afe14dba3259d5569e866783f0d1d6237fee"
+}

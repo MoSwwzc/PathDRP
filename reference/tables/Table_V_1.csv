@@ -1,0 +1,3 @@
+﻿Model,Same cosine,Other cosine,Gap,RBF MMD²,10-NN accuracy,Cancer silhouette,Effective rank
+TransDRP,0.5743,0.1468,0.4275,0.0520,72.9%,-0.0515,3.19
+PathDRP,0.6701,0.4106,0.2595,0.0537,83.9%,0.1875,5.15

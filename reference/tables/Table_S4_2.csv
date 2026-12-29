@@ -1,0 +1,11 @@
+﻿Drug,Hallmark gene set,Within AUROC,Permutation p,BH q
+Temozolomide,Apical surface,0.7587,0.00001,0.00110
+Temozolomide,Estrogen response early,0.2165,0.00001,0.00110
+Temozolomide,Estrogen response late,0.2078,0.00001,0.00110
+Temozolomide,Kras signaling dn,0.2271,0.00001,0.00110
+Temozolomide,Protein secretion,0.2442,0.00002,0.00176
+Temozolomide,Epithelial mesenchymal transition,0.7468,0.00003,0.00220
+Temozolomide,Glycolysis,0.7436,0.00004,0.00220
+Temozolomide,Spermatogenesis,0.2519,0.00004,0.00220
+Temozolomide,Unfolded protein response,0.7349,0.00007,0.00343
+Cisplatin,Unfolded protein response,0.6370,0.00015,0.00529

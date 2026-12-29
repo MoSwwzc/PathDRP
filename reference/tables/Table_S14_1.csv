@@ -1,0 +1,13 @@
+﻿Endpoint,Records,Comparator,Drugs,Δ (pp),Nominal 95% CI
+CR,All patients,Other outputs,9,+0.001,"[-0.011, 0.014]"
+CR,All patients,Mean of nine outputs,9,+0.006,"[-0.009, 0.025]"
+CR,Single drug,Other outputs,6,+0.010,"[-0.040, 0.088]"
+CR,Single drug,Mean of nine outputs,6,-0.002,"[-0.047, 0.041]"
+CR,Multiple drugs,Other outputs,9,0.000,"[-0.016, 0.015]"
+CR,Multiple drugs,Mean of nine outputs,9,+0.004,"[-0.018, 0.025]"
+CR+PR,All patients,Other outputs,9,-0.003,"[-0.019, 0.012]"
+CR+PR,All patients,Mean of nine outputs,9,+0.004,"[-0.017, 0.030]"
+CR+PR,Single drug,Other outputs,6,+0.018,"[-0.038, 0.102]"
+CR+PR,Single drug,Mean of nine outputs,6,+0.005,"[-0.043, 0.054]"
+CR+PR,Multiple drugs,Other outputs,9,-0.006,"[-0.024, 0.011]"
+CR+PR,Multiple drugs,Mean of nine outputs,9,+0.001,"[-0.025, 0.029]"

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+.env
+outputs*/
+results*/
+*.bak
+data/*
+!data/genes.txt
+!data/*.json
+
+inputs/
+work/
+.ruff_cache/
+*.nbc
+*.nbi

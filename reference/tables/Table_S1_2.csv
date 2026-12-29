@@ -1,0 +1,4 @@
+﻿Family,Count,Intervals above zero,Interpretation
+Individual,48,48,Nominal paired 95% intervals
+Eight comparisons,48,46,Eight baselines within one endpoint and metric
+All 48 comparisons,48,43,"Eight baselines, two endpoints and three metrics"
